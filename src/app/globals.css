@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --positive: #22c55e;
+  --negative: #ef4444;
+  --tactical: #3b82f6;
+  --neutral: #9ca3af;
+}
